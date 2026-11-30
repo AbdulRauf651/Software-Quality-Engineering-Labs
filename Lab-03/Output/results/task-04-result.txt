@@ -1,0 +1,16 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 03 - Task 04 (Exercise 6: Dropdown Selection)
+
+Objective:
+Select dropdown options by visible text, index and value.
+
+Output:
+Selected by text: Option 1
+Selected by index: Option 2
+Selected by value: Option 1
+
+Result: PASSED
+
+Conclusion:
+The dropdown option was selected successfully using text, index and value.

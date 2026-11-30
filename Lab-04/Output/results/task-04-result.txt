@@ -1,0 +1,22 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 04 - Task 04 (Lab Task: All Three Alerts)
+
+Objective:
+Handle simple alert, confirm dialog and prompt dialog in one script.
+
+Output:
+Simple alert text: You clicked a button
+Simple alert accepted.
+------------------------------
+Confirm text: Do you confirm action?
+Confirm result on page: You selected Cancel
+------------------------------
+Prompt message: Please enter your name
+Prompt response on page: You entered Abdul Rauf
+Name appears in the response text
+
+Result: PASSED
+
+Conclusion:
+All three alert types were handled successfully in one test.

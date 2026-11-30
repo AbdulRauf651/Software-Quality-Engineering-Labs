@@ -1,0 +1,19 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 05 - Task 04 (Lab Task 2: Implicit vs Explicit Wait Time)
+
+Objective:
+Measure and compare the time taken by implicit and explicit waits.
+
+Output:
+Implicit wait time: 5.07 seconds
+Explicit wait time: 5.19 seconds
+------------------------------
+Comparison:
+Implicit wait is set one time and works for all find_element calls.
+Explicit wait waits for one specific condition (like visible or clickable).
+
+Result: PASSED
+
+Conclusion:
+Both waits took about 5 seconds. Implicit wait applies globally, while explicit wait targets one specific condition.

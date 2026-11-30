@@ -1,0 +1,18 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 05 - Task 03 (Lab Task 1: Dynamic Buttons)
+
+Objective:
+Wait for dynamic buttons to become clickable/visible and click them.
+
+Output:
+Button 1 (Will enable 5 seconds) is clickable now
+Button 1 clicked
+Button 2 (Visible After 5 Seconds) is visible now
+Button 2 clicked
+Color change button is visible: Color Change
+
+Result: PASSED
+
+Conclusion:
+Both dynamic buttons were handled correctly using waits.

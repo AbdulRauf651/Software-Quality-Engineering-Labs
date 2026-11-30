@@ -1,0 +1,17 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 02 - Task 02 (Exercise 4: Username Field)
+
+Objective:
+Locate the username field using four different locators.
+
+Output:
+Username field found using ID
+Username field found using NAME
+Username field found using CSS Selector
+Username field found using XPath
+
+Result: PASSED
+
+Conclusion:
+The username field was found successfully using ID, NAME, CSS Selector and XPath.

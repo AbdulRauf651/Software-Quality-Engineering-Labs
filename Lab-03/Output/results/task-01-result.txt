@@ -1,0 +1,18 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 03 - Task 01 (Exercise 3: Registration Form)
+
+Objective:
+Fill in a registration form (first name, last name, email, gender, mobile) and verify the values.
+
+Output:
+First name: Abdul
+Last name: Rauf
+Email: abdulrauf@example.com
+Gender selected: True
+Mobile: 3001234567
+
+Result: PASSED
+
+Conclusion:
+All form fields were filled and the entered values were read back correctly.

@@ -1,0 +1,14 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 05 - Task 01 (Exercise 1: Implicit Wait)
+
+Objective:
+Use an implicit wait so Selenium waits for an element to appear.
+
+Output:
+Button text: Will enable 5 seconds
+
+Result: PASSED
+
+Conclusion:
+The implicit wait allowed the element to be found and its text was printed.

@@ -1,0 +1,17 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 03 - Task 02 (Exercise 4: Checkbox State)
+
+Objective:
+Check the state of a checkbox before and after clicking it.
+
+Output:
+Initial state: False
+State after first click: True
+State after second click: False
+Checkbox returned to its original state
+
+Result: PASSED
+
+Conclusion:
+The checkbox toggled on the first click and returned to its original state on the second click.

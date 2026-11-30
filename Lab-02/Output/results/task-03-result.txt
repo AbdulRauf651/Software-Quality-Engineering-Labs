@@ -1,0 +1,26 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 02 - Task 03 (Exercise 5: Text Inputs using CSS)
+
+Objective:
+Find all text input fields on the page using a CSS selector and print their ids.
+
+Output:
+Total text inputs found: 12
+Input id: tnb-google-search-input
+Input id: filter-tutorials-input
+Input id: filter-references-input
+Input id: filter-exercises-input
+Input id: filter-certified-input
+Input id: filter-services-input
+Input id: fname
+Input id: lname
+Input id:
+Input id:
+Input id:
+Input id:
+
+Result: PASSED
+
+Conclusion:
+12 text input fields were found using the CSS selector. Some inputs have no id, so their id is printed empty.

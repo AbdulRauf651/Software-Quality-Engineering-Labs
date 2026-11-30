@@ -1,0 +1,14 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 02 - Task 04 (Exercise 6: Table Cell using XPath)
+
+Objective:
+Get the text of a specific table cell (2nd td in 3rd tr) using XPath.
+
+Output:
+Text of 2nd td in 3rd tr: Jason
+
+Result: PASSED
+
+Conclusion:
+The XPath located the required cell and returned the text Jason.

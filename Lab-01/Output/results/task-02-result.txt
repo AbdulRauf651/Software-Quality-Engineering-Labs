@@ -1,0 +1,15 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 01 - Task 02 (Exercise 4: Browser History)
+
+Objective:
+Navigate through websites and verify the browser history using back and forward.
+
+Output:
+Title after back twice: Google
+Title after forward once: Wikipedia
+
+Result: PASSED
+
+Conclusion:
+Back and forward navigation worked correctly and showed the expected page titles.

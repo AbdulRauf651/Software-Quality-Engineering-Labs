@@ -1,0 +1,21 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 03 - Task 03 (Exercise 5: Radio Buttons)
+
+Objective:
+Select radio buttons and verify that only one option stays selected at a time.
+
+Output:
+After selecting Male:
+Male selected: True
+Female selected: False
+Other selected: False
+After selecting Female:
+Male selected: False
+Female selected: True
+Other selected: False
+
+Result: PASSED
+
+Conclusion:
+Only one radio button was selected at a time, as expected.

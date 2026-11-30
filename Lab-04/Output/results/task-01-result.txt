@@ -1,0 +1,15 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 04 - Task 01 (Exercise 1: Simple Alert)
+
+Objective:
+Click a button that opens a simple alert, read its text and accept it.
+
+Output:
+Alert text: You clicked a button
+Alert accepted.
+
+Result: PASSED
+
+Conclusion:
+The alert text was read correctly and the alert was accepted.

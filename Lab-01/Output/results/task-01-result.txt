@@ -1,0 +1,21 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 01 - Task 01 (Exercise 3: Three Website Navigation)
+
+Objective:
+Open three websites one after another using Selenium, print the title and URL of each, then test browser back and forward navigation.
+
+Output:
+Website 1 title: Google
+Website 1 url: https://www.google.com/
+Website 2 title: Wikipedia
+Website 2 url: https://www.wikipedia.org/
+Website 3 title: Welcome to Python.org
+Website 3 url: https://www.python.org/
+After back twice: Google
+After forward once: Wikipedia
+
+Result: PASSED
+
+Conclusion:
+All three websites opened and their titles and URLs were printed correctly. Going back twice returned to Google and going forward once moved to Wikipedia.

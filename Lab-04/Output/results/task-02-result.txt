@@ -1,0 +1,15 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 04 - Task 02 (Exercise 2: Confirm Dialog)
+
+Objective:
+Open a confirm dialog, read its text and dismiss it (Cancel).
+
+Output:
+Confirm text: Do you confirm action?
+Page result: You selected Cancel
+
+Result: PASSED
+
+Conclusion:
+The confirm dialog was dismissed and the page showed the Cancel result.

@@ -1,0 +1,20 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 01 - Task 04 (Exercise 6: Complete Navigation Test)
+
+Objective:
+Combine opening two websites, back, forward and refresh in one complete navigation test.
+
+Output:
+First website title: Google
+First website url: https://www.google.com/
+Second website title: Wikipedia
+Second website url: https://www.wikipedia.org/
+Title after back: Google
+Title after forward: Wikipedia
+Title after refresh: Wikipedia
+
+Result: PASSED
+
+Conclusion:
+All navigation actions (open, back, forward, refresh) worked as expected.

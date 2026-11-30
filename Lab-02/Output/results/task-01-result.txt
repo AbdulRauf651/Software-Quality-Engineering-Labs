@@ -1,0 +1,14 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 02 - Task 01 (Exercise 3: Count Links on Wikipedia)
+
+Objective:
+Open a Wikipedia page and count all the links on it using Selenium locators.
+
+Output:
+Total links found: 384
+
+Result: PASSED
+
+Conclusion:
+The script located all link elements on the page and counted 384 links.

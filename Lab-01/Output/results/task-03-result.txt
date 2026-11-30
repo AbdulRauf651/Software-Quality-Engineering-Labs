@@ -1,0 +1,16 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 01 - Task 03 (Exercise 5: Refresh Verification)
+
+Objective:
+Refresh a page and verify that the page title stays the same.
+
+Output:
+Title before refresh: Welcome to Python.org
+Title after refresh: Welcome to Python.org
+Title is same before and after refresh
+
+Result: PASSED
+
+Conclusion:
+The page title was identical before and after refresh, so refresh works correctly.

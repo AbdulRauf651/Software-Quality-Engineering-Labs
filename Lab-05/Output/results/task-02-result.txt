@@ -1,0 +1,15 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 05 - Task 02 (Exercise 2: Explicit Wait)
+
+Objective:
+Use an explicit wait to click a button when it becomes clickable.
+
+Output:
+Button clicked after it became clickable.
+Color change element visible: Color Change
+
+Result: PASSED
+
+Conclusion:
+The explicit wait clicked the button only after it became clickable.
