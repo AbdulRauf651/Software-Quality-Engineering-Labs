@@ -15,3 +15,6 @@ This repository contains all Software Quality Engineering lab work for the semes
 - **Lab-03:** Form elements: registration form, checkbox state, radio buttons, dropdown selection.
 - **Lab-04:** Alerts: simple alert, confirm dialog, prompt dialog, and handling all three alerts.
 - **Lab-05:** Waits: implicit wait, explicit wait, dynamic buttons, implicit vs explicit wait timing.
+- **Lab-06:** Screenshots: full-page screenshots of three websites, screenshot of a single element (header), and timestamped screenshot saved automatically when a test fails.
+- **Lab-07:** Form validation testing: required fields left empty, phone number field validation, and password and confirm password mismatch.
+
