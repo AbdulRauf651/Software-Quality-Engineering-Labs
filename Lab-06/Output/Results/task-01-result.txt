@@ -1,0 +1,16 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 06 - Task 01 (Task 16: Three Website Screenshots)
+
+Objective:
+Visit three websites using Selenium and save a screenshot of each one.
+
+Output:
+Screenshot saved: wikipedia_screenshot.png
+Screenshot saved: python_screenshot.png
+Screenshot saved: github_screenshot.png
+
+Result: PASSED
+
+Conclusion:
+Wikipedia, Python.org and GitHub were opened one after another and a screenshot of each website was saved successfully.

@@ -1,0 +1,17 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 07 - Task 02 (Task 20: Phone Number Validation)
+
+Objective:
+Enter letters and numbers in the phone number field and check how the field behaves.
+
+Output:
+Entered value: abc123xyz
+Value accepted by field: abc123xyz
+OBSERVATION: Alphabetical characters were not blocked by the field.
+Evidence saved: task20_phone_validation.png
+
+Result: PASSED (Observation recorded)
+
+Conclusion:
+The phone number field accepted alphabetic characters, so it does not restrict input to digits only.

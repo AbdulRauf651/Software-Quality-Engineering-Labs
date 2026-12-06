@@ -1,0 +1,14 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 06 - Task 02 (Task 17: Header Element Screenshot)
+
+Objective:
+Wait for the header element of python.org and save a screenshot of only that element.
+
+Output:
+Header screenshot saved: website_header.png
+
+Result: PASSED
+
+Conclusion:
+The header element was located using an explicit wait and its screenshot was saved successfully.

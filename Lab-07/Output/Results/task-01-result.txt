@@ -1,0 +1,20 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 07 - Task 01 (Task 19: Required Fields Left Empty)
+
+Objective:
+Submit the DemoQA practice form without entering any data and check the required field validation.
+
+Output:
+firstName: valid = False
+Validation message: Please fill out this field.
+lastName: valid = False
+Validation message: Please fill out this field.
+userNumber: valid = False
+Validation message: Please fill out this field.
+Evidence saved: task19_required_fields.png
+
+Result: PASSED
+
+Conclusion:
+All three required fields (first name, last name, mobile number) were invalid and showed the message "Please fill out this field." when the form was submitted empty.

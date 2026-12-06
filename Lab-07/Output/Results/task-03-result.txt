@@ -1,0 +1,15 @@
+Name: Abdul Rauf
+ID: bse-24f-646
+Lab 07 - Task 03 (Task 21: Password Confirmation Mismatch)
+
+Objective:
+Enter different values in the password and confirm password fields and check that an error message appears.
+
+Output:
+Validation message: Passwords do not match.
+Evidence saved: task21_password_mismatch.png
+
+Result: PASSED
+
+Conclusion:
+When the password and confirm password were different, the form showed the message "Passwords do not match." and did not accept the registration.
